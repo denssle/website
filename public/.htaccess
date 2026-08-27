@@ -9,3 +9,12 @@ DirectoryIndex index.php index.html
 <Files "zaehler.php">
 	Require all denied
 </Files>
+
+# "A man is not dead while his name is still spoken." – Terry Pratchett († 2015).
+# In den Klackern aus der Scheibenwelt bleibt ein Name im Umlauf, solange die
+# Nachricht weitergereicht wird; im Netz macht das dieser Kopf. Er wird nicht
+# ausgewertet und aendert nichts an der Seite – er faehrt einfach mit.
+# Siehe https://gnuterrypratchett.com/
+<IfModule mod_headers.c>
+	Header set X-Clacks-Overhead "GNU Terry Pratchett"
+</IfModule>

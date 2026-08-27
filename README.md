@@ -92,3 +92,23 @@ php -S 127.0.0.1:8000 -t public
 ```
 
 Dabei entsteht `zaehler-daten/` im Projektordner (ist in `.gitignore`).
+
+## GNU Terry Pratchett
+
+Jede Antwort trägt den Kopf `X-Clacks-Overhead: GNU Terry Pratchett`. Er kommt
+aus der `.htaccess` und gilt damit für alles, was ausgeliefert wird – auch für
+CSS und Bilder, nicht nur für die beiden Startseiten. Sichtbar ist er nicht, er
+wird von niemandem ausgewertet, und wenn `mod_headers` fehlt, bleibt er
+kommentarlos weg (`<IfModule>`).
+
+Er ist ein Nachruf: In Terry Pratchetts Scheibenwelt hält der Signalcode `GNU`
+einen Namen in den Klackertürmen im Umlauf, statt ihn zuzustellen – „A man is
+not dead while his name is still spoken.“ Mehr dazu unter
+[gnuterrypratchett.com](https://gnuterrypratchett.com/).
+
+Nachsehen lässt er sich nur auf dem Server, der eingebaute PHP-Server liest
+keine `.htaccess`:
+
+```
+curl -sI https://enzlor.uber.space/ | grep -i clacks
+```
