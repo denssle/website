@@ -136,7 +136,7 @@ $besuche = zaehler_stand();
 					<p>
 						Webanwendung zur Planung privater Veranstaltungen: Termine anlegen,
 						Gäste einladen, Zu- und Absagen im Blick behalten. Dazu Profile,
-						Freundschaften und Gruppen.
+						Freundschaften und Gruppen. Auf Deutsch und Englisch.
 					</p>
 					<p class="technik">SvelteKit · TypeScript · MariaDB</p>
 					<p class="verweise">

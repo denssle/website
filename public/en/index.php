@@ -132,7 +132,8 @@ $besuche = zaehler_stand();
 					<p>
 						A web application for planning private events: schedule dates,
 						invite guests, keep track of who has accepted and who has declined.
-						Plus profiles, friendships and groups.
+						Plus profiles, friendships and groups. Available in English and
+						German.
 					</p>
 					<p class="technik">SvelteKit · TypeScript · MariaDB</p>
 					<p class="verweise">
@@ -312,9 +313,10 @@ $besuche = zaehler_stand();
 			</div>
 
 			<!-- Ehrlicher Hinweis statt einer Enttäuschung hinter dem ersten Klick:
-			     die verlinkten Projekte selbst sind deutschsprachig. -->
+			     außer Festival sind die verlinkten Projekte deutschsprachig. -->
 			<p class="fuss-hinweis">
-				Note: the linked projects themselves have German-language interfaces.
+				Note: apart from Festival, the linked projects have German-language
+				interfaces.
 			</p>
 
 			<div class="fuss-zeile fuss-zeile--leise">
