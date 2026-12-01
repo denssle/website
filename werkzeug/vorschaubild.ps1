@@ -21,7 +21,7 @@ $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Drawing
 
 $wurzel = Split-Path -Parent $PSScriptRoot
-$domain = 'enzlor.uber.space'
+$domain = 'enzlor.de'
 
 # Je Sprache: Augenbraue, Unterzeile und Ziel. Der Name bleibt gleich.
 $fassungen = @(

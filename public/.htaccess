@@ -18,3 +18,18 @@ DirectoryIndex index.php index.html
 <IfModule mod_headers.c>
 	Header set X-Clacks-Overhead "GNU Terry Pratchett"
 </IfModule>
+
+# Die Seite heisst seit Dezember 2026 enzlor.de. Die alte Uberspace-Adresse und
+# www.enzlor.de leiten dauerhaft dorthin um, damit alte Links und Lesezeichen
+# weiter ankommen. Die Liste ist bewusst eng: Andere Namen, die ebenfalls in
+# diesem DocumentRoot landen (etwa festival.enzlor.uber.space), bleiben, wie
+# sie sind. Die Apps unter /festival, /houses, /twitch und /config laufen ueber
+# eigene Backends, kommen hier also gar nicht vorbei und sind nicht betroffen.
+# .well-known bleibt ausgenommen, damit die Zertifikatserneuerung fuer die alten
+# Namen weiter klappt.
+<IfModule mod_rewrite.c>
+	RewriteEngine On
+	RewriteCond %{REQUEST_URI} !^/\.well-known/
+	RewriteCond %{HTTP_HOST} ^(www\.enzlor\.de|enzlor\.uber\.space)$ [NC]
+	RewriteRule ^ https://enzlor.de%{REQUEST_URI} [R=301,L]
+</IfModule>

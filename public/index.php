@@ -20,12 +20,12 @@ $besuche = zaehler_stand();
 		<link rel="stylesheet" href="style.css" />
 		<!-- hreflang verlangt absolute URLs. x-default zeigt auf die deutsche
 		     Fassung: sie ist der Standard, /en/ die Alternative. -->
-		<link rel="alternate" hreflang="de" href="https://enzlor.uber.space/" />
-		<link rel="alternate" hreflang="en" href="https://enzlor.uber.space/en/" />
+		<link rel="alternate" hreflang="de" href="https://enzlor.de/" />
+		<link rel="alternate" hreflang="en" href="https://enzlor.de/en/" />
 		<link
 			rel="alternate"
 			hreflang="x-default"
-			href="https://enzlor.uber.space/"
+			href="https://enzlor.de/"
 		/>
 		<!-- Vorschaukarte in Messengern und sozialen Netzen. Das Bild ist 1200×630
 		     groß – das Format, das LinkedIn, Facebook und Co. als große Karte
@@ -41,10 +41,10 @@ $besuche = zaehler_stand();
 			property="og:description"
 			content="Übersicht über meine Projekte: ein Planer für private Veranstaltungen, ein Discord-Bot und ein Browserspiel."
 		/>
-		<meta property="og:url" content="https://enzlor.uber.space/" />
+		<meta property="og:url" content="https://enzlor.de/" />
 		<meta
 			property="og:image"
-			content="https://enzlor.uber.space/vorschaubild.png"
+			content="https://enzlor.de/vorschaubild.png"
 		/>
 		<meta property="og:image:type" content="image/png" />
 		<meta property="og:image:width" content="1200" />

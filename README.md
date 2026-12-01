@@ -1,6 +1,6 @@
 # Einstiegsseite
 
-Die gemeinsame Startseite unter [enzlor.uber.space](https://enzlor.uber.space/) –
+Die gemeinsame Startseite unter [enzlor.de](https://enzlor.de/) –
 von hier aus sind die übrigen Projekte erreichbar.
 
 Gedacht als **Visitenkarte**: eine Stelle, an der alle Projekte zusammenlaufen –
@@ -110,5 +110,5 @@ Nachsehen lässt er sich nur auf dem Server, der eingebaute PHP-Server liest
 keine `.htaccess`:
 
 ```
-curl -sI https://enzlor.uber.space/ | grep -i clacks
+curl -sI https://enzlor.de/ | grep -i clacks
 ```
