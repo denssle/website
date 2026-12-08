@@ -1,0 +1,47 @@
+<!doctype html>
+<!-- Fehlerseite für alles, was es hier nicht gibt (ErrorDocument in der
+     .htaccess). Sie kann unter jeder beliebigen Adresse ausgeliefert werden,
+     auch unter /en/irgendwas/tief/drin – deshalb sind alle Verweise absolut
+     ab der Wurzel, relative würden ins Leere zeigen.
+
+     Eine Seite für beide Sprachen: Apache kennt nur ein ErrorDocument, und eine
+     Spracherkennung gibt es auf dieser Seite bewusst nicht (siehe README). Also
+     steht beides da, Deutsch zuerst. noindex, damit Suchmaschinen sie nicht als
+     Inhalt aufnehmen. -->
+<html lang="de">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Nicht gefunden – Dominik Hellweg</title>
+		<meta name="robots" content="noindex" />
+		<meta name="color-scheme" content="dark" />
+		<meta name="theme-color" content="#181818" />
+		<link rel="stylesheet" href="/style.css" />
+		<link rel="icon" type="image/png" href="/favicon.png" />
+	</head>
+	<body>
+		<header class="kopf">
+			<div class="kopf-zeile">
+				<p class="augenbraue">Dominik Hellweg</p>
+			</div>
+			<h1>404</h1>
+			<p class="vorspann">
+				Hier ist nichts. Vielleicht ein alter Link oder ein Tippfehler – die
+				Projekte stehen auf der Startseite.
+			</p>
+			<p class="vorspann" lang="en">
+				Nothing here. Perhaps an old link or a typo – the projects are on the
+				start page.
+			</p>
+		</header>
+
+		<main>
+			<p class="verweise">
+				<a class="verweis verweis--haupt" href="/">Zur Startseite</a>
+				<a class="verweis" href="/en/" hreflang="en" lang="en"
+					>English start page</a
+				>
+			</p>
+		</main>
+	</body>
+</html>

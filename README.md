@@ -21,8 +21,9 @@ statt der Seite.
 public/
 ├── index.php         Deutsche Fassung (Standard), erreichbar unter /
 ├── datenschutz.html  Datenschutzhinweise
+├── 404.html          Fehlerseite, zweisprachig; Verweise absolut ab der Wurzel
 ├── zaehler.php       Besucherzähler, von beiden Startseiten eingebunden
-├── .htaccess         DirectoryIndex; sperrt den direkten Aufruf von zaehler.php
+├── .htaccess         DirectoryIndex, Fehlerseite; sperrt den direkten Aufruf von zaehler.php
 ├── en/
 │   ├── index.php     Englische Fassung, erreichbar unter /en/
 │   └── privacy.html  Datenschutz, englisch (verbindlich ist die deutsche Fassung)

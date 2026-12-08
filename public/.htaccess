@@ -3,6 +3,11 @@
 # vorgibt.
 DirectoryIndex index.php index.html
 
+# Eigene Fehlerseite statt der nackten Apache-Meldung. Der Pfad muss ab der
+# Wurzel angegeben sein (kein voller URL – sonst leitet Apache um, und der
+# Aufrufer bekommt 302 statt 404).
+ErrorDocument 404 /404.html
+
 # zaehler.php wird von den Startseiten eingebunden und ist als eigene Adresse
 # sinnlos. Der Ausschluss gilt nur fuer Abrufe ueber den Webserver; das Einbinden
 # innerhalb von PHP bleibt davon unberuehrt.
