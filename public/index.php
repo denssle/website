@@ -122,8 +122,9 @@ $besuche = zaehler_stand();
 			</div>
 			<h1>Projekte</h1>
 			<p class="vorspann">
-				Was hier so läuft – eine Webanwendung zur Veranstaltungsplanung, ein
-				Discord-Bot und ein Browserspiel im Werden. Alles offener Quelltext.
+				Private Projekte, offener Quelltext, kein Kundengeschäft – einfach Sachen,
+				die ich gerne baue. Was hier so läuft: eine Webanwendung zur
+				Veranstaltungsplanung, ein Discord-Bot und ein Browserspiel im Werden.
 			</p>
 		</header>
 

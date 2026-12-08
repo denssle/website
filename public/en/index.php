@@ -118,8 +118,9 @@ $besuche = zaehler_stand();
 			</div>
 			<h1>Projects</h1>
 			<p class="vorspann">
-				What runs here – a web application for planning events, a Discord bot and
-				a browser game in the making. All open source.
+				Personal projects, open source, no client work – just things I enjoy
+				building. What runs here: a web application for planning events, a
+				Discord bot and a browser game in the making.
 			</p>
 		</header>
 
