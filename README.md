@@ -27,7 +27,13 @@ public/
 ├── en/
 │   ├── index.php     Englische Fassung, erreichbar unter /en/
 │   └── privacy.html  Datenschutz, englisch (verbindlich ist die deutsche Fassung)
-└── style.css         Gestaltung für alle Seiten
+├── style.css         Gestaltung für alle Seiten
+├── favicon.png       Symbol im Browser-Tab
+└── apple-touch-icon.png  Symbol auf dem Startbildschirm, aus dem Favicon erzeugt
+
+werkzeug/             Bauhilfen, werden nicht ausgeliefert
+├── vorschaubild.ps1  erzeugt die Vorschaubilder (og:image) beider Sprachen
+└── touch-icon.ps1    erzeugt apple-touch-icon.png aus favicon.png
 ```
 
 **Beide Sprachfassungen sind eigenständige Dateien.** Seit dem Zähler liegt PHP
@@ -41,6 +47,25 @@ wird über den Umschalter oben rechts.
 
 Umgekehrt gehört **nicht** jedes Projekt hierher: was nicht öffentlich sein soll,
 wird hier auch nicht genannt – weder in der Übersicht noch in dieser Datei.
+
+## Ein Projekt aufnehmen
+
+Die Karte allein reicht nicht: Die Seite fasst ihre Projekte an mehreren Stellen
+zusammen („Planer, Discord-Bot und Browserspiel“), und die müssen mitziehen. Je
+Sprache, also in `index.php` **und** `en/index.php`:
+
+1. die Projektkarte selbst
+2. der Vorspann unter der Überschrift
+3. `<meta name="description">`
+4. `og:description`
+5. `og:image:alt`
+
+Dazu einmal für beide Sprachen:
+
+6. die Unterzeile `Unter` in `werkzeug/vorschaubild.ps1` – danach das Skript
+   laufen lassen und die beiden neuen PNGs mit committen.
+
+Wer nur die Karte ergänzt, verschickt beim Teilen weiter die alte Aufzählung.
 
 ## Farben
 

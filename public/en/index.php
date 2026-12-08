@@ -55,6 +55,7 @@ $besuche = zaehler_stand();
 		<meta property="og:locale:alternate" content="de_DE" />
 		<meta name="twitter:card" content="summary_large_image" />
 		<link rel="icon" type="image/png" href="../favicon.png" />
+		<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
 	</head>
 	<body>
 		<!-- Icon-Vorrat: einmal definiert, per <use> an jeder Stelle eingesetzt.

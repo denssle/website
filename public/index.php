@@ -59,6 +59,7 @@ $besuche = zaehler_stand();
 		<!-- Ein Bild für alle vier Seiten, deshalb liegt es im Wurzelverzeichnis
 		     und die englische Fassung greift mit ../ darauf zu. -->
 		<link rel="icon" type="image/png" href="favicon.png" />
+		<link rel="apple-touch-icon" href="apple-touch-icon.png" />
 	</head>
 	<body>
 		<!-- Icon-Vorrat: einmal definiert, per <use> an jeder Stelle eingesetzt.

@@ -24,6 +24,20 @@ ErrorDocument 404 /404.html
 	Header set X-Clacks-Overhead "GNU Terry Pratchett"
 </IfModule>
 
+# Zwischenspeichern fuer CSS und Bilder. Die Dateinamen tragen keine Version,
+# eine Aenderung kommt also erst an, wenn die Frist abgelaufen ist – deshalb
+# bewusst kurz: ein Tag fuer das Stylesheet, eine Woche fuer die Bilder. Danach
+# fragt der Browser per ETag nach und bekommt meist nur ein 304. HTML und PHP
+# bleiben aussen vor, die Startseite traegt den Besucherzaehler.
+<IfModule mod_headers.c>
+	<FilesMatch "\.css$">
+		Header set Cache-Control "public, max-age=86400"
+	</FilesMatch>
+	<FilesMatch "\.png$">
+		Header set Cache-Control "public, max-age=604800"
+	</FilesMatch>
+</IfModule>
+
 # Die Seite heisst seit Dezember 2026 enzlor.de. Die alte Uberspace-Adresse und
 # www.enzlor.de leiten dauerhaft dorthin um, damit alte Links und Lesezeichen
 # weiter ankommen. Die Liste ist bewusst eng: Andere Namen, die ebenfalls in
