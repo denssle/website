@@ -213,7 +213,7 @@ $besuche = zaehler_stand();
 				<li class="projekt">
 					<div class="projekt-kopf">
 						<h2 lang="de">Kuchenverteilung</h2>
-						<span class="status">In development</span>
+						<span class="status status--live">Live</span>
 					</div>
 					<p>
 						A guessing game about the distribution of wealth: share a cake among

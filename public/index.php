@@ -218,7 +218,7 @@ $besuche = zaehler_stand();
 				<li class="projekt">
 					<div class="projekt-kopf">
 						<h2>Kuchenverteilung</h2>
-						<span class="status">In Entwicklung</span>
+						<span class="status status--live">Live</span>
 					</div>
 					<p>
 						Ratespiel zur Vermögensverteilung: Ein Kuchen wird auf vier Teller
