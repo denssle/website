@@ -12,7 +12,7 @@ $besuche = zaehler_stand();
 		<title>Dominik Hellweg – Projects</title>
 		<meta
 			name="description"
-			content="An overview of my projects: a planner for private events, a Discord bot and a browser game."
+			content="An overview of my projects: a planner for private events, a Discord bot, a browser game and a guessing game about wealth distribution."
 		/>
 		<meta name="color-scheme" content="dark" />
 		<meta name="theme-color" content="#181818" />
@@ -37,7 +37,7 @@ $besuche = zaehler_stand();
 		<meta property="og:title" content="Dominik Hellweg – Projects" />
 		<meta
 			property="og:description"
-			content="An overview of my projects: a planner for private events, a Discord bot and a browser game."
+			content="An overview of my projects: a planner for private events, a Discord bot, a browser game and a guessing game about wealth distribution."
 		/>
 		<meta property="og:url" content="https://enzlor.de/en/" />
 		<meta
@@ -49,7 +49,7 @@ $besuche = zaehler_stand();
 		<meta property="og:image:height" content="630" />
 		<meta
 			property="og:image:alt"
-			content="Dominik Hellweg – Projects. A web app, a Discord bot and a browser game."
+			content="Dominik Hellweg – Projects. A web app, a Discord bot, a browser game and a guessing game."
 		/>
 		<meta property="og:locale" content="en_US" />
 		<meta property="og:locale:alternate" content="de_DE" />
@@ -120,7 +120,7 @@ $besuche = zaehler_stand();
 			<p class="vorspann">
 				Personal projects, open source, no client work – just things I enjoy
 				building. What runs here: a web application for planning events, a
-				Discord bot and a browser game in the making.
+				Discord bot, a browser game in the making and a guessing game with cake.
 			</p>
 		</header>
 
@@ -206,6 +206,37 @@ $besuche = zaehler_stand();
 								<use href="#icon-github" />
 							</svg>
 							Source &amp; concept
+						</a>
+					</p>
+				</li>
+
+				<li class="projekt">
+					<div class="projekt-kopf">
+						<h2 lang="de">Kuchenverteilung</h2>
+						<span class="status">In development</span>
+					</div>
+					<p>
+						A guessing game about the distribution of wealth: share a cake among
+						four plates – the richest one percent, the nine percent below, the
+						middle 40 and the bottom half – then see how wealth is really split. Ten
+						countries, data from the World Inequality Database, no JavaScript at
+						all. In German.
+					</p>
+					<p class="technik">HTML · CSS · Node.js</p>
+					<p class="verweise">
+						<!-- Eigene Subdomain statt Pfad, siehe die deutsche Fassung. Die Seite
+						     selbst gibt es nur auf Deutsch, daher hreflang. -->
+						<a
+							class="verweis verweis--haupt"
+							href="https://kuchenverteilung.enzlor.uber.space/"
+							hreflang="de"
+							>Have a slice</a
+						>
+						<a class="verweis" href="https://github.com/denssle/kuchenverteilung">
+							<svg class="icon" aria-hidden="true" focusable="false">
+								<use href="#icon-github" />
+							</svg>
+							Source
 						</a>
 					</p>
 				</li>

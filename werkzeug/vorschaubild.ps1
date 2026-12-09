@@ -27,12 +27,12 @@ $domain = 'enzlor.de'
 $fassungen = @(
 	@{
 		Auge  = 'P R O J E K T E'
-		Unter = 'Webanwendung, Discord-Bot und Browserspiel.'
+		Unter = 'Webanwendung, Discord-Bot und zwei Spiele.'
 		Ziel  = Join-Path $wurzel 'public/vorschaubild.png'
 	},
 	@{
 		Auge  = 'P R O J E C T S'
-		Unter = 'A web app, a Discord bot and a browser game.'
+		Unter = 'A web app, a Discord bot and two games.'
 		Ziel  = Join-Path $wurzel 'public/en/vorschaubild.png'
 	}
 )

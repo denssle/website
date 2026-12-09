@@ -13,7 +13,7 @@ $besuche = zaehler_stand();
 		<title>Dominik Hellweg – Projekte</title>
 		<meta
 			name="description"
-			content="Übersicht über meine Projekte: ein Planer für private Veranstaltungen, ein Discord-Bot und ein Browserspiel."
+			content="Übersicht über meine Projekte: ein Planer für private Veranstaltungen, ein Discord-Bot, ein Browserspiel und ein Ratespiel zur Vermögensverteilung."
 		/>
 		<meta name="color-scheme" content="dark" />
 		<meta name="theme-color" content="#181818" />
@@ -39,7 +39,7 @@ $besuche = zaehler_stand();
 		<meta property="og:title" content="Dominik Hellweg – Projekte" />
 		<meta
 			property="og:description"
-			content="Übersicht über meine Projekte: ein Planer für private Veranstaltungen, ein Discord-Bot und ein Browserspiel."
+			content="Übersicht über meine Projekte: ein Planer für private Veranstaltungen, ein Discord-Bot, ein Browserspiel und ein Ratespiel zur Vermögensverteilung."
 		/>
 		<meta property="og:url" content="https://enzlor.de/" />
 		<meta
@@ -51,7 +51,7 @@ $besuche = zaehler_stand();
 		<meta property="og:image:height" content="630" />
 		<meta
 			property="og:image:alt"
-			content="Dominik Hellweg – Projekte. Eine Webanwendung, ein Discord-Bot und ein Browserspiel."
+			content="Dominik Hellweg – Projekte. Eine Webanwendung, ein Discord-Bot, ein Browserspiel und ein Ratespiel."
 		/>
 		<meta property="og:locale" content="de_DE" />
 		<meta property="og:locale:alternate" content="en_US" />
@@ -124,7 +124,8 @@ $besuche = zaehler_stand();
 			<p class="vorspann">
 				Private Projekte, offener Quelltext, kein Kundengeschäft – einfach Sachen,
 				die ich gerne baue. Was hier so läuft: eine Webanwendung zur
-				Veranstaltungsplanung, ein Discord-Bot und ein Browserspiel im Werden.
+				Veranstaltungsplanung, ein Discord-Bot, ein Browserspiel im Werden und ein
+				Ratespiel mit Kuchen.
 			</p>
 		</header>
 
@@ -210,6 +211,36 @@ $besuche = zaehler_stand();
 								<use href="#icon-github" />
 							</svg>
 							Quelltext &amp; Konzept
+						</a>
+					</p>
+				</li>
+
+				<li class="projekt">
+					<div class="projekt-kopf">
+						<h2>Kuchenverteilung</h2>
+						<span class="status">In Entwicklung</span>
+					</div>
+					<p>
+						Ratespiel zur Vermögensverteilung: Ein Kuchen wird auf vier Teller
+						verteilt – das reichste Prozent, die neun Prozent darunter, die mittleren
+						40 und die untere Hälfte. Danach zeigt sich, wie das Vermögen wirklich
+						verteilt ist. Zehn Länder, Daten aus der World Inequality Database, ganz
+						ohne JavaScript.
+					</p>
+					<p class="technik">HTML · CSS · Node.js</p>
+					<p class="verweise">
+						<!-- Eigene Subdomain statt Pfad: die Seite ist reines HTML und CSS und
+						     liegt in ihrem eigenen DocumentRoot. Deshalb hier die volle Adresse. -->
+						<a
+							class="verweis verweis--haupt"
+							href="https://kuchenverteilung.enzlor.uber.space/"
+							>Zum Kuchen</a
+						>
+						<a class="verweis" href="https://github.com/denssle/kuchenverteilung">
+							<svg class="icon" aria-hidden="true" focusable="false">
+								<use href="#icon-github" />
+							</svg>
+							Quelltext
 						</a>
 					</p>
 				</li>
