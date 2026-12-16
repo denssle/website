@@ -122,7 +122,7 @@ $besuche = zaehler_stand();
 			</div>
 			<h1>Projekte</h1>
 			<p class="vorspann">
-				Private Projekte, meist offener Quelltext, kein Kundengeschäft – einfach
+				Private Projekte, offener Quelltext, kein Kundengeschäft – einfach
 				Sachen, die ich gerne baue. Was hier so läuft: eine Webanwendung zur
 				Veranstaltungsplanung, ein Discord-Bot, ein Browserspiel im Werden, ein
 				Ratespiel mit Kuchen und Pokale fürs Verzocken.
@@ -258,13 +258,18 @@ $besuche = zaehler_stand();
 					</p>
 					<p class="technik">SvelteKit · TypeScript</p>
 					<p class="verweise">
-						<!-- Eigene Subdomain, deshalb die volle Adresse. Kein Quelltext-Verweis:
-						     das Repository ist privat. -->
+						<!-- Eigene Subdomain, deshalb die volle Adresse. -->
 						<a
 							class="verweis verweis--haupt"
 							href="https://steam-pokale.enzlor.uber.space/"
 							>Zur Pokalvergabe</a
 						>
+						<a class="verweis" href="https://github.com/denssle/steam-pokale">
+							<svg class="icon" aria-hidden="true" focusable="false">
+								<use href="#icon-github" />
+							</svg>
+							Quelltext
+						</a>
 					</p>
 				</li>
 			</ul>

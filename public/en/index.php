@@ -118,7 +118,7 @@ $besuche = zaehler_stand();
 			</div>
 			<h1>Projects</h1>
 			<p class="vorspann">
-				Personal projects, mostly open source, no client work – just things I
+				Personal projects, open source, no client work – just things I
 				enjoy building. What runs here: a web application for planning events, a
 				Discord bot, a browser game in the making, a guessing game with cake and
 				trophies for time spent gaming.
@@ -255,12 +255,17 @@ $besuche = zaehler_stand();
 					</p>
 					<p class="technik">SvelteKit · TypeScript</p>
 					<p class="verweise">
-						<!-- Kein Quelltext-Verweis: das Repository ist privat. -->
 						<a
 							class="verweis verweis--haupt"
 							href="https://steam-pokale.enzlor.uber.space/"
 							>See the trophies</a
 						>
+						<a class="verweis" href="https://github.com/denssle/steam-pokale">
+							<svg class="icon" aria-hidden="true" focusable="false">
+								<use href="#icon-github" />
+							</svg>
+							Source
+						</a>
 					</p>
 				</li>
 			</ul>
