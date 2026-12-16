@@ -254,7 +254,7 @@ $besuche = zaehler_stand();
 						Legt die Steam-Rückblicke 2026 von Freunden nebeneinander und verleiht
 						Pokale, um die niemand gebeten hat – etwa „Vollzeitstelle“, „Sitzfleisch“
 						oder „Drehtür“. Die Runde kommt per Steam-Anmeldung oder Link zusammen;
-						gelesen werden nur öffentliche Rückblicke.
+						gelesen werden nur öffentliche Rückblicke. Auf Deutsch und Englisch.
 					</p>
 					<p class="technik">SvelteKit · TypeScript</p>
 					<p class="verweise">

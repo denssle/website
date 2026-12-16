@@ -250,16 +250,15 @@ $besuche = zaehler_stand();
 					<p>
 						Puts the Steam year-in-reviews of friends side by side and hands out
 						trophies nobody asked for. Sign in with Steam or paste links to get a
-						group together; only public reviews are read. In German.
+						group together; only public reviews are read. Available in English and
+						German.
 					</p>
 					<p class="technik">SvelteKit · TypeScript</p>
 					<p class="verweise">
-						<!-- Kein Quelltext-Verweis: das Repository ist privat. Die Seite selbst
-						     gibt es bisher nur auf Deutsch, daher hreflang. -->
+						<!-- Kein Quelltext-Verweis: das Repository ist privat. -->
 						<a
 							class="verweis verweis--haupt"
 							href="https://steam-pokale.enzlor.uber.space/"
-							hreflang="de"
 							>See the trophies</a
 						>
 					</p>
@@ -370,10 +369,11 @@ $besuche = zaehler_stand();
 			</div>
 
 			<!-- Ehrlicher Hinweis statt einer Enttäuschung hinter dem ersten Klick:
-			     außer Festival sind die verlinkten Projekte deutschsprachig. -->
+			     außer Festival und Steam-Pokale sind die verlinkten Projekte
+			     deutschsprachig. -->
 			<p class="fuss-hinweis">
-				Note: apart from Festival, the linked projects have German-language
-				interfaces.
+				Note: apart from Festival and <span lang="de">Steam-Pokale</span>, the
+				linked projects have German-language interfaces.
 			</p>
 
 			<div class="fuss-zeile fuss-zeile--leise">
