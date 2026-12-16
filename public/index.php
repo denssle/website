@@ -13,7 +13,7 @@ $besuche = zaehler_stand();
 		<title>Dominik Hellweg – Projekte</title>
 		<meta
 			name="description"
-			content="Übersicht über meine Projekte: ein Planer für private Veranstaltungen, ein Discord-Bot, ein Browserspiel und ein Ratespiel zur Vermögensverteilung."
+			content="Übersicht über meine Projekte: ein Planer für private Veranstaltungen, ein Discord-Bot, ein Browserspiel, ein Ratespiel zur Vermögensverteilung und Pokale für Steam-Rückblicke."
 		/>
 		<meta name="color-scheme" content="dark" />
 		<meta name="theme-color" content="#181818" />
@@ -39,7 +39,7 @@ $besuche = zaehler_stand();
 		<meta property="og:title" content="Dominik Hellweg – Projekte" />
 		<meta
 			property="og:description"
-			content="Übersicht über meine Projekte: ein Planer für private Veranstaltungen, ein Discord-Bot, ein Browserspiel und ein Ratespiel zur Vermögensverteilung."
+			content="Übersicht über meine Projekte: ein Planer für private Veranstaltungen, ein Discord-Bot, ein Browserspiel, ein Ratespiel zur Vermögensverteilung und Pokale für Steam-Rückblicke."
 		/>
 		<meta property="og:url" content="https://enzlor.de/" />
 		<meta
@@ -51,7 +51,7 @@ $besuche = zaehler_stand();
 		<meta property="og:image:height" content="630" />
 		<meta
 			property="og:image:alt"
-			content="Dominik Hellweg – Projekte. Eine Webanwendung, ein Discord-Bot, ein Browserspiel und ein Ratespiel."
+			content="Dominik Hellweg – Projekte. Webanwendungen, ein Discord-Bot und zwei Spiele."
 		/>
 		<meta property="og:locale" content="de_DE" />
 		<meta property="og:locale:alternate" content="en_US" />
@@ -122,10 +122,10 @@ $besuche = zaehler_stand();
 			</div>
 			<h1>Projekte</h1>
 			<p class="vorspann">
-				Private Projekte, offener Quelltext, kein Kundengeschäft – einfach Sachen,
-				die ich gerne baue. Was hier so läuft: eine Webanwendung zur
-				Veranstaltungsplanung, ein Discord-Bot, ein Browserspiel im Werden und ein
-				Ratespiel mit Kuchen.
+				Private Projekte, meist offener Quelltext, kein Kundengeschäft – einfach
+				Sachen, die ich gerne baue. Was hier so läuft: eine Webanwendung zur
+				Veranstaltungsplanung, ein Discord-Bot, ein Browserspiel im Werden, ein
+				Ratespiel mit Kuchen und Pokale fürs Verzocken.
 			</p>
 		</header>
 
@@ -242,6 +242,29 @@ $besuche = zaehler_stand();
 							</svg>
 							Quelltext
 						</a>
+					</p>
+				</li>
+
+				<li class="projekt">
+					<div class="projekt-kopf">
+						<h2>Steam-Pokale</h2>
+						<span class="status status--live">Live</span>
+					</div>
+					<p>
+						Legt die Steam-Rückblicke 2026 von Freunden nebeneinander und verleiht
+						Pokale, um die niemand gebeten hat – etwa „Vollzeitstelle“, „Sitzfleisch“
+						oder „Drehtür“. Die Runde kommt per Steam-Anmeldung oder Link zusammen;
+						gelesen werden nur öffentliche Rückblicke.
+					</p>
+					<p class="technik">SvelteKit · TypeScript</p>
+					<p class="verweise">
+						<!-- Eigene Subdomain, deshalb die volle Adresse. Kein Quelltext-Verweis:
+						     das Repository ist privat. -->
+						<a
+							class="verweis verweis--haupt"
+							href="https://steam-pokale.enzlor.uber.space/"
+							>Zur Pokalvergabe</a
+						>
 					</p>
 				</li>
 			</ul>

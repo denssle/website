@@ -12,7 +12,7 @@ $besuche = zaehler_stand();
 		<title>Dominik Hellweg – Projects</title>
 		<meta
 			name="description"
-			content="An overview of my projects: a planner for private events, a Discord bot, a browser game and a guessing game about wealth distribution."
+			content="An overview of my projects: a planner for private events, a Discord bot, a browser game, a guessing game about wealth distribution and trophies for Steam year-in-reviews."
 		/>
 		<meta name="color-scheme" content="dark" />
 		<meta name="theme-color" content="#181818" />
@@ -37,7 +37,7 @@ $besuche = zaehler_stand();
 		<meta property="og:title" content="Dominik Hellweg – Projects" />
 		<meta
 			property="og:description"
-			content="An overview of my projects: a planner for private events, a Discord bot, a browser game and a guessing game about wealth distribution."
+			content="An overview of my projects: a planner for private events, a Discord bot, a browser game, a guessing game about wealth distribution and trophies for Steam year-in-reviews."
 		/>
 		<meta property="og:url" content="https://enzlor.de/en/" />
 		<meta
@@ -49,7 +49,7 @@ $besuche = zaehler_stand();
 		<meta property="og:image:height" content="630" />
 		<meta
 			property="og:image:alt"
-			content="Dominik Hellweg – Projects. A web app, a Discord bot, a browser game and a guessing game."
+			content="Dominik Hellweg – Projects. Web apps, a Discord bot and two games."
 		/>
 		<meta property="og:locale" content="en_US" />
 		<meta property="og:locale:alternate" content="de_DE" />
@@ -118,9 +118,10 @@ $besuche = zaehler_stand();
 			</div>
 			<h1>Projects</h1>
 			<p class="vorspann">
-				Personal projects, open source, no client work – just things I enjoy
-				building. What runs here: a web application for planning events, a
-				Discord bot, a browser game in the making and a guessing game with cake.
+				Personal projects, mostly open source, no client work – just things I
+				enjoy building. What runs here: a web application for planning events, a
+				Discord bot, a browser game in the making, a guessing game with cake and
+				trophies for time spent gaming.
 			</p>
 		</header>
 
@@ -238,6 +239,29 @@ $besuche = zaehler_stand();
 							</svg>
 							Source
 						</a>
+					</p>
+				</li>
+
+				<li class="projekt">
+					<div class="projekt-kopf">
+						<h2 lang="de">Steam-Pokale</h2>
+						<span class="status status--live">Live</span>
+					</div>
+					<p>
+						Puts the Steam year-in-reviews of friends side by side and hands out
+						trophies nobody asked for. Sign in with Steam or paste links to get a
+						group together; only public reviews are read. In German.
+					</p>
+					<p class="technik">SvelteKit · TypeScript</p>
+					<p class="verweise">
+						<!-- Kein Quelltext-Verweis: das Repository ist privat. Die Seite selbst
+						     gibt es bisher nur auf Deutsch, daher hreflang. -->
+						<a
+							class="verweis verweis--haupt"
+							href="https://steam-pokale.enzlor.uber.space/"
+							hreflang="de"
+							>See the trophies</a
+						>
 					</p>
 				</li>
 			</ul>
