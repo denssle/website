@@ -32,7 +32,8 @@ public/
 └── apple-touch-icon.png  Symbol auf dem Startbildschirm, aus dem Favicon erzeugt
 
 werkzeug/             Bauhilfen, werden nicht ausgeliefert
-├── vorschaubild.ps1  erzeugt die Vorschaubilder (og:image) beider Sprachen
+├── vorschaubild.sh   erzeugt die Vorschaubilder (og:image) beider Sprachen
+├── vorschaubild.html  Vorlage dazu
 └── touch-icon.ps1    erzeugt apple-touch-icon.png aus favicon.png
 ```
 
@@ -62,8 +63,11 @@ Sprache, also in `index.php` **und** `en/index.php`:
 
 Dazu einmal für beide Sprachen:
 
-6. die Unterzeile `Unter` in `werkzeug/vorschaubild.ps1` – danach das Skript
-   laufen lassen und die beiden neuen PNGs mit committen.
+6. die Unterzeile in `werkzeug/vorschaubild.sh` – danach `bash
+   werkzeug/vorschaubild.sh` laufen lassen, die beiden neuen PNGs ansehen und
+   mit committen. Das Skript läuft unter Linux wie unter Windows (Git Bash) und
+   braucht nur einen Browser: Chromium/Chrome, Edge oder Firefox. Die Schrift im
+   Bild kommt vom Rechner – Segoe UI unter Windows, Noto Sans unter Linux.
 
 Wer nur die Karte ergänzt, verschickt beim Teilen weiter die alte Aufzählung.
 
